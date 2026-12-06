@@ -23,4 +23,3 @@ img2cbz [flags] <folder>
 ```bash
 img2cbz -o my_comic.cbz -pad -r ./my_comic_folder
 ```
-```
